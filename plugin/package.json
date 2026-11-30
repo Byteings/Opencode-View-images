@@ -1,0 +1,9 @@
+{
+  "name": "vision-media-universal",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Make any OpenCode model see images and GIFs via local vision descriptions",
+  "exports": {
+    ".": "./index.js"
+  }
+}
